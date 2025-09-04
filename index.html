@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <form class="form">
+        <h1>Sort Three Numbers</h1>
+        <label>Enter Number 1:</label> <br>
+        <input type="number" name="num1" id="num1">
+
+        <label>Enter Number 2:</label> <br>
+        <input type="number" name="num2" id="num2">
+
+        <label>Enter Number 3:</label> <br>
+        <input type="number" name="num3" id="num3">
+
+        <label>Sort Order:</label> <br>
+
+        <select name="" id="select">
+            <option value="asc">Ascending</option>
+            <option value="des">Descending</option>
+        </select>
+
+        <div class="button">
+            <input type="button" value="sord" onclick="sort1()">
+            <input type="button" value="clear" onreset="Clear()">
+        </div>
+
+        <P id="display"></P>
+    </form>
+    <script src="script.js"></script>
+</body>
+
+</html>

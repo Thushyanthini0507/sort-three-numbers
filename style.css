@@ -1,0 +1,55 @@
+  body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: rgb(241, 228, 252);
+  }
+
+  label {
+      color: black;
+      font-weight: bold;
+  }
+
+  #num1,
+  #num2,
+  #num3 {
+      width: 320px;
+      margin-top: 8px;
+      border-radius: 8px;
+      border: 1px solid rgba(25, 25, 25, 0.197);
+      padding: 10px;
+      margin-bottom: 15px;
+  }
+
+  #select {
+      width: 342px;
+      border-radius: 8px;
+      border: 1px solid rgba(25, 25, 25, 0.197);
+      padding: 10px;
+      margin: 10px 0px;
+  }
+
+  .form {
+      width: 350px;
+      background-color: white;
+      border-radius: 10px;
+      margin: 30px auto;
+      padding: 20px;
+      box-shadow: 0px 0px 15px 0px rgba(0, 0, 0, 0.297);
+  }
+
+  h1 {
+      text-align: center;
+      color: grey;
+  }
+
+  input[type="button"] {
+      background-color: blueviolet;
+      width: 150px;
+      padding: 12px;
+      border: none;
+      outline: none;
+      border-radius: 10px;
+      color: white;
+      font-size: 18px;
+      margin-top: 20px;
+      margin-left: 10px;
+  }
